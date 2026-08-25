@@ -1,3 +1,5 @@
+
+
 # 无限深渊 - Infinite Abyss
 
 **中文** | [English](README_EN.md)
@@ -151,6 +153,9 @@ llm:
 server:
   port: 8080
   host: "0.0.0.0"
+
+database:
+  path: "./data/abyss.db"
 
 game:
   enable_adult_mode: true
